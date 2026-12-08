@@ -1,6 +1,6 @@
 import os
 
-SENTENCE = "Finish 30 quests in 7 days to climb the leaderboard and mint a Climber badge that only streak holders can claim."
+SENTENCE = "Complete 30 quests in 7 days, top the leaderboard, and mint a Climber badge that only agents holding a 7-day streak can claim."
 
 
 def main():
